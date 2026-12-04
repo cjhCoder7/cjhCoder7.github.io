@@ -1,4 +1,4 @@
-{% assign link_labels = "Blog|Paper|Preprint|Tech Report|GitHub|Hugging Face|ModelScope|Data|HF Paper|HF Daily Paper|alphaXiv" | split: "|" %}
+{% assign link_labels = "Blog|Paper|Preprint|Tech Report|GitHub|Hugging Face|ModelScope|Data|HF Paper|alphaXiv" | split: "|" %}
 {% assign wechat_labels = "" | split: "|" %}
 {% for entry in include.links %}
     {% unless link_labels contains entry[0] %}

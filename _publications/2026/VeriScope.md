@@ -16,4 +16,9 @@ authors:
   - Xianglong Liu
 links:
   Paper: https://openreview.net/forum?id=sH1tih031m
+  Preprint: https://arxiv.org/abs/2612.01356
+  GitHub: https://github.com/zwpride/VeriScope
+  Data: https://huggingface.co/datasets/Multilingual-Multimodal-NLP/VeriScope
+  HF Paper: https://huggingface.co/papers/2612.01356
+  alphaXiv: https://www.alphaxiv.org/abs/2612.01356
 ---
